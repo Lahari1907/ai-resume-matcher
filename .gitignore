@@ -1,0 +1,27 @@
+﻿# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.properties
+application-dev.properties
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Python
+nlp-service/venv/
+nlp-service/.venv/
+nlp-service/__pycache__/
+nlp-service/*.pyc
+
+# Java / Spring Boot
+backend-gateway/target/
+backend-gateway/.mvn/
+
+# Node / React
+frontend-ui/node_modules/
+frontend-ui/dist/
